@@ -1,16 +1,14 @@
 import * as rejected from "../data/RejectMessage.js";
-import { AcceptedUsers } from "../data/AcceptedUsers.js";
+import { ACCEPTED_USERS } from "../data/AcceptedUsers.js";
 
 export class InvalidLoginInput {
   wrongUser = "wrong_user";
   constructor() {
-    const accepted = new AcceptedUsers();
-
     // 🔐 Locked-out user
     this.lockedOutUser = rejected.lockedOutUser;
 
     // 🟩 Accepted user (valid username, but will be used for negative tests)
-    this.acceptedUser = accepted.users[0];
+    this.acceptedUser = ACCEPTED_USERS.users[0];
 
     // ❌ Empty username case
     this.emptyUsername = "";

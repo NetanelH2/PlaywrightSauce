@@ -1,11 +1,10 @@
 //🌐 URLS
-export const baseUrl = "https://www.saucedemo.com";
+export const baseUrl = 'https://www.saucedemo.com'
 
 export const urls = {
-  loginUrl: `${baseUrl}/`,
   inventoryUrl: `${baseUrl}/inventory.html`,
   cartUrl: `${baseUrl}/cart.html`,
   step1Url: `${baseUrl}/checkout-step-one.html`,
   step2Url: `${baseUrl}/checkout-step-two.html`,
   completeUrl: `${baseUrl}/checkout-complete.html`,
-};
+}

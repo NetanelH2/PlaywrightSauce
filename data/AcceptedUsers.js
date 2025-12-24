@@ -1,16 +1,12 @@
-export class AcceptedUsers {
-  //🔑 private password
-  #password = "secret_sauce";
-  users = [
-    { username: "standard_user", password: this.#password },
-    { username: "problem_user", password: this.#password },
-    { username: "performance_glitch_user", password: this.#password },
-    { username: "error_user", password: this.#password },
-    { username: "visual_user", password: this.#password },
-  ];
+const PASSWORD = 'secret_sauce'
 
-  //🔑 geting password
-  getPassword() {
-    return this.#password;
-  }
+export const ACCEPTED_USERS = {
+  password: PASSWORD,
+  users: [
+    {username: 'standard_user', password: PASSWORD},
+    {username: 'problem_user', password: PASSWORD},
+    {username: 'performance_glitch_user', password: PASSWORD},
+    {username: 'error_user', password: PASSWORD},
+    {username: 'visual_user', password: PASSWORD},
+  ],
 }

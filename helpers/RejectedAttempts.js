@@ -6,19 +6,19 @@ export function WrongLoginStatus(username, password) {
     username === rejectedUsers.lockedOutUser.username &&
     password === rejectedUsers.lockedOutUser.password
   ) {
-    return rejectedUsers.lockedOutUserMessage();
+    return rejectedUsers.REJECT_MESSAGES.lockedOutUser;
   }
 
   // ❌ Empty username
   if (!username) {
-    return rejectedUsers.emptyUsernameMessage();
+    return rejectedUsers.REJECT_MESSAGES.emptyUsername;
   }
 
   // ❌ Empty password
   if (!password) {
-    return rejectedUsers.emptyPasswordMessage();
+    return rejectedUsers.REJECT_MESSAGES.emptyPassword;
   }
 
   // ❌ Wrong credentials
-  return rejectedUsers.wrongUserMessage();
+  return rejectedUsers.REJECT_MESSAGES.wrongUser;
 }
